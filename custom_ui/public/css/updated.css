@@ -1,0 +1,173 @@
+/* ================================
+   🌿 TEAL BLUE THEME — ERPNext
+================================ */
+:root {
+  --teal-primary: #0F9D8A;
+  --teal-dark:    #0a7a6b;
+  --teal-mid:     #5DCAA5;
+  --teal-light:   #e0f5f2;
+  --sidebar-bg:   #0d2d2a;
+  --sidebar-hover:#1a3d39;
+  --bg-color:     #f2f6fa;
+  --card-bg:      #ffffff;
+  --text-color:   #1a2332;
+  --text-muted:   #6b7a8d;
+  --border-color: #e4eaf3;
+  --radius:       10px;
+  --radius-sm:    7px;
+}
+
+/* NAVBAR */
+.navbar {
+  background: var(--card-bg) !important;
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: none;
+  padding: 0 !important;
+}
+.navbar .navbar-brand img { display: none; }
+
+/* SIDEBAR — full dark teal, flush left */
+.desk-sidebar,
+.sidebar-column {
+  background: var(--sidebar-bg) !important;
+  border-right: none !important;
+  padding: 0 !important;
+  min-width: 220px !important;
+  width: 220px !important;
+}
+
+/* Nav items — edge-to-edge with left border accent */
+.desk-sidebar .item,
+.desk-sidebar .standard-sidebar-item {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 8px 16px !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  border-left: 2.5px solid transparent !important;
+  color: rgba(255,255,255,0.55) !important;
+  font-size: 12.5px !important;
+  font-weight: 400 !important;
+  transition: all 0.15s ease !important;
+  width: 100% !important;
+}
+.desk-sidebar .item:hover,
+.desk-sidebar .standard-sidebar-item:hover {
+  background: var(--sidebar-hover) !important;
+  color: rgba(255,255,255,0.9) !important;
+  border-left-color: rgba(255,255,255,0.2) !important;
+  transform: none !important;
+}
+.desk-sidebar .item.selected,
+.desk-sidebar .item.active,
+.desk-sidebar .standard-sidebar-item.selected {
+  background: rgba(15,157,138,0.18) !important;
+  color: #4dd4c0 !important;
+  font-weight: 600 !important;
+  border-left-color: var(--teal-mid) !important;
+}
+
+/* Sidebar section labels */
+.desk-sidebar .sidebar-section-head,
+.desk-sidebar .section-head {
+  font-size: 9.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: .1em !important;
+  color: rgba(255,255,255,0.28) !important;
+  padding: 10px 16px 4px !important;
+  text-transform: uppercase !important;
+}
+
+/* Sidebar icons */
+.desk-sidebar .item .icon,
+.desk-sidebar .item svg {
+  width: 14px !important;
+  height: 14px !important;
+  opacity: .65 !important;
+  filter: brightness(10) !important;
+}
+.desk-sidebar .item:hover .icon,
+.desk-sidebar .item.active .icon {
+  opacity: 1 !important;
+}
+
+/* PAGE BACKGROUND */
+body, .layout-main {
+  background: var(--bg-color) !important;
+}
+
+/* PAGE HEADER */
+.page-head {
+  background: var(--card-bg) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+  box-shadow: none !important;
+}
+.page-head .page-title { font-weight: 700 !important; color: var(--text-color) !important; }
+
+/* CARDS / SECTIONS */
+.card, .widget, .form-page,
+.layout-main-section {
+  background: var(--card-bg) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: none !important;
+}
+
+/* Stat card top accent */
+.number-card {
+  position: relative !important;
+  overflow: hidden !important;
+}
+.number-card::before {
+  content: '' !important;
+  position: absolute !important;
+  top: 0; left: 0; right: 0 !important;
+  height: 3px !important;
+  background: var(--teal-mid) !important;
+}
+
+/* INPUTS */
+.form-control, input, select, textarea {
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--radius-sm) !important;
+  background: #fff !important;
+}
+.form-control:focus, input:focus, select:focus {
+  border-color: var(--teal-primary) !important;
+  box-shadow: 0 0 0 3px rgba(15,157,138,0.12) !important;
+}
+
+/* PRIMARY BUTTON */
+.btn-primary {
+  background: var(--teal-primary) !important;
+  border-color: var(--teal-primary) !important;
+  border-radius: var(--radius-sm) !important;
+}
+.btn-primary:hover {
+  background: var(--teal-dark) !important;
+  border-color: var(--teal-dark) !important;
+}
+
+/* SECONDARY / OUTLINE BUTTON */
+.btn-secondary, .btn-default {
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--radius-sm) !important;
+  color: var(--text-muted) !important;
+  background: var(--card-bg) !important;
+}
+.btn-secondary:hover { border-color: var(--teal-primary) !important; color: var(--teal-primary) !important; }
+
+/* SETUP / ONBOARDING WIDGET */
+.onboarding-step.active { background: var(--teal-light) !important; color: var(--teal-dark) !important; }
+.onboarding-step:hover  { background: var(--teal-light) !important; }
+
+/* LIST ROWS */
+.list-row-container:hover { background: #f0faf8 !important; }
+
+/* PROGRESS BAR */
+.progress-bar { background: var(--teal-primary) !important; }
+
+/* LINKS / BADGES */
+a { color: var(--teal-primary) !important; }
+.indicator.green { background: var(--teal-mid) !important; }

@@ -1,0 +1,275 @@
+/* ================================
+   🌿 LIGHT SOFT THEME — ENHANCED
+================================ */
+:root {
+  --primary-color: #7fb3ff;
+  --primary-dark: #6aa4f7;
+  --accent-color: #a8e6cf;
+  --bg-color: #f4f7fc;
+  --card-bg: #ffffff;
+  --text-color: #2f3542;
+  --text-muted: #6b7280;
+  --border-color: #e2eaf5;
+  --hover-bg: #eef4ff;
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 2px 8px rgba(60,100,180,.05);
+  --shadow-md: 0 6px 20px rgba(60,100,180,.09);
+  --shadow-card: 0 8px 32px rgba(60,100,180,.07), 0 1px 4px rgba(60,100,180,.05);
+}
+
+/* ================================
+   🌐 BACKGROUND
+================================ */
+body {
+  background-color: var(--bg-color) !important;
+}
+
+/* ================================
+   🔝 NAVBAR
+================================ */
+.navbar {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ================================
+   📂 SIDEBAR — GRADIENT WASH
+================================ */
+.desk-sidebar {
+  background: linear-gradient(175deg, #f8fbff 0%, #eef4ff 100%) !important;
+  border-right: 1px solid var(--border-color);
+}
+
+.desk-sidebar .item {
+  color: var(--text-muted) !important;
+  border-radius: var(--radius-sm);
+  margin: 3px 8px;
+  padding: 9px 12px;
+  transition: all 0.2s ease;
+  font-size: 13px;
+}
+
+.desk-sidebar .item:hover {
+  background: rgba(127, 179, 255, 0.12);
+  color: var(--primary-color) !important;
+  transform: translateX(2px);
+}
+
+.desk-sidebar .item.selected,
+.desk-sidebar .item.active {
+  background: linear-gradient(135deg,
+    rgba(127, 179, 255, 0.18) 0%,
+    rgba(168, 230, 207, 0.12) 100%);
+  color: #3a7bd5 !important;
+  font-weight: 600;
+  border: 1px solid rgba(127, 179, 255, 0.22);
+}
+
+/* ================================
+   📦 PAGE WRAPPER — OUTER SHELL
+================================ */
+.page-container,
+.page-wrapper {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  margin: 12px;
+}
+
+/* ================================
+   📄 MAIN CONTENT AREA
+================================ */
+.layout-main-section-wrapper,
+.layout-main-section {
+  background: #f6f8fd !important;
+  padding: 20px !important;
+}
+
+/* ================================
+   📦 CARDS / WIDGETS
+================================ */
+.card,
+.widget,
+.form-page {
+  background: var(--card-bg) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: var(--shadow-sm) !important;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.card:hover,
+.widget:hover {
+  box-shadow: var(--shadow-md) !important;
+  transform: translateY(-1px);
+}
+
+/* Top accent bar on cards */
+.card.highlight::before,
+.widget.highlight::before {
+  content: '';
+  display: block;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+/* ================================
+   📊 STAT / METRIC CARDS
+================================ */
+.stat-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  padding: 16px;
+  position: relative;
+  overflow: hidden;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-color), #a8cfff);
+}
+
+.stat-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+/* ================================
+   🧾 INPUT FIELDS
+================================ */
+.form-control,
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+  border-radius: var(--radius-sm) !important;
+  border: 1px solid var(--border-color) !important;
+  background: #ffffff !important;
+  font-size: 13px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 3px rgba(127, 179, 255, 0.12) !important;
+  outline: none;
+}
+
+/* ================================
+   🔘 BUTTONS
+================================ */
+.btn-primary {
+  background: linear-gradient(135deg, #7fb3ff 0%, #6aa4f7 100%) !important;
+  border: none !important;
+  border-radius: var(--radius-sm) !important;
+  font-weight: 600 !important;
+  box-shadow: 0 2px 8px rgba(127, 179, 255, 0.35);
+  transition: transform 0.18s, box-shadow 0.18s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(127, 179, 255, 0.45) !important;
+}
+
+.btn-secondary,
+.btn-default {
+  background: #ffffff !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--radius-sm) !important;
+  color: var(--text-muted) !important;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.btn-secondary:hover,
+.btn-default:hover {
+  background: var(--hover-bg) !important;
+  border-color: var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+
+/* ================================
+   🏷️ STATUS PILLS / BADGES
+================================ */
+.indicator,
+.badge {
+  border-radius: 20px !important;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 3px 10px !important;
+}
+
+/* ================================
+   📊 LIST / TABLE ROWS
+================================ */
+.list-row-container {
+  border-bottom: 1px solid rgba(226, 234, 245, 0.6);
+  transition: background 0.18s;
+}
+
+.list-row-container:hover {
+  background-color: var(--hover-bg) !important;
+}
+
+/* Table header */
+.list-row.header,
+thead tr {
+  background: #fafbff !important;
+}
+
+.list-row.header .list-row-col,
+th {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+/* ================================
+   📈 PROGRESS BARS
+================================ */
+.progress-bar {
+  background: linear-gradient(90deg,
+    var(--primary-color) 0%,
+    #a8cfff 100%) !important;
+  border-radius: 10px;
+}
+
+.progress {
+  background: #eef2f9 !important;
+  border-radius: 10px;
+  height: 6px;
+}
+
+/* ================================
+   📏 SPACING
+================================ */
+.container {
+  padding-left: 16px !important;
+  padding-right: 16px !important;
+}
+
+.section-head {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}

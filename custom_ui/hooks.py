@@ -4,6 +4,8 @@ app_publisher = "nithin"
 app_description = "Customization"
 app_email = "nithinlogu1234@gmail.com"
 app_license = "mit"
+app_include_css = "/assets/custom_ui/css/container_fixed.css"
+
 
 # Apps
 # ------------------

@@ -1,0 +1,256 @@
+/* ================================
+   🌿 LIGHT SOFT THEME — FULL WIDTH
+================================ */
+:root {
+  --primary-color: #7fb3ff;
+  --primary-dark: #6aa4f7;
+  --accent-color: #a8e6cf;
+  --bg-color: #f4f7fc;
+  --card-bg: #ffffff;
+  --text-color: #2f3542;
+  --text-muted: #6b7280;
+  --border-color: #e2eaf5;
+  --hover-bg: #eef4ff;
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 2px 8px rgba(60,100,180,.05);
+  --shadow-md: 0 6px 20px rgba(60,100,180,.09);
+  --shadow-card: 0 8px 32px rgba(60,100,180,.07), 0 1px 4px rgba(60,100,180,.05);
+}
+
+/* ================================
+   🚀 REMOVE ALL SIDE GAPS
+================================ */
+.page-container,
+.page-wrapper {
+  margin: 0 !important;
+  border-radius: 0 !important;
+  width: 100% !important;
+}
+
+/* Full width container */
+.container,
+.container-fluid {
+  max-width: 100% !important;
+  width: 100% !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* Remove hidden spacing */
+.desk-container {
+  padding-left: 0 !important;
+}
+
+/* Main sections */
+.layout-main-section-wrapper,
+.layout-main-section {
+  padding: 16px !important;
+  background: #f6f8fd !important;
+}
+
+/* Ensure full stretch */
+body,
+.page-body,
+.main-section {
+  width: 100% !important;
+  background-color: var(--bg-color) !important;
+}
+
+/* ================================
+   🔝 NAVBAR
+================================ */
+.navbar {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ================================
+   📂 SIDEBAR
+================================ */
+.desk-sidebar {
+  background: linear-gradient(175deg, #f8fbff 0%, #eef4ff 100%) !important;
+  border-right: 1px solid var(--border-color);
+}
+
+.desk-sidebar .item {
+  color: var(--text-muted) !important;
+  border-radius: var(--radius-sm);
+  margin: 3px 8px;
+  padding: 9px 12px;
+  transition: all 0.2s ease;
+  font-size: 13px;
+}
+
+.desk-sidebar .item:hover {
+  background: rgba(127, 179, 255, 0.12);
+  color: var(--primary-color) !important;
+  transform: translateX(2px);
+}
+
+.desk-sidebar .item.selected,
+.desk-sidebar .item.active {
+  background: linear-gradient(135deg,
+    rgba(127, 179, 255, 0.18) 0%,
+    rgba(168, 230, 207, 0.12) 100%);
+  color: #3a7bd5 !important;
+  font-weight: 600;
+  border: 1px solid rgba(127, 179, 255, 0.22);
+}
+
+/* ================================
+   📦 PAGE WRAPPER (CARD STYLE INSIDE)
+================================ */
+.page-container,
+.page-wrapper {
+  background: #ffffff;
+  border: none;
+  box-shadow: none;
+}
+
+/* ================================
+   📄 MAIN CONTENT
+================================ */
+.layout-main-section-wrapper {
+  background: #f6f8fd !important;
+}
+
+/* ================================
+   📦 CARDS
+================================ */
+.card,
+.widget,
+.form-page {
+  background: var(--card-bg) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: var(--shadow-sm) !important;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.card:hover,
+.widget:hover {
+  box-shadow: var(--shadow-md) !important;
+  transform: translateY(-1px);
+}
+
+/* Top accent */
+.card.highlight::before,
+.widget.highlight::before {
+  content: '';
+  display: block;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+/* ================================
+   📊 STAT CARDS
+================================ */
+.stat-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  padding: 16px;
+  position: relative;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-color), #a8cfff);
+}
+
+/* ================================
+   🧾 INPUTS
+================================ */
+.form-control,
+input,
+select,
+textarea {
+  border-radius: var(--radius-sm) !important;
+  border: 1px solid var(--border-color) !important;
+  background: #ffffff !important;
+  font-size: 13px;
+}
+
+.form-control:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 3px rgba(127, 179, 255, 0.12) !important;
+  outline: none;
+}
+
+/* ================================
+   🔘 BUTTONS
+================================ */
+.btn-primary {
+  background: linear-gradient(135deg, #7fb3ff 0%, #6aa4f7 100%) !important;
+  border: none !important;
+  border-radius: var(--radius-sm) !important;
+  font-weight: 600 !important;
+  box-shadow: 0 2px 8px rgba(127, 179, 255, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(127, 179, 255, 0.45) !important;
+}
+
+.btn-secondary,
+.btn-default {
+  background: #ffffff !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--radius-sm) !important;
+  color: var(--text-muted) !important;
+}
+
+.btn-secondary:hover,
+.btn-default:hover {
+  background: var(--hover-bg) !important;
+  border-color: var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+
+/* ================================
+   📊 TABLES
+================================ */
+.list-row-container {
+  border-bottom: 1px solid rgba(226, 234, 245, 0.6);
+}
+
+.list-row-container:hover {
+  background-color: var(--hover-bg) !important;
+}
+
+thead tr {
+  background: #fafbff !important;
+}
+
+th {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* ================================
+   📈 PROGRESS
+================================ */
+.progress-bar {
+  background: linear-gradient(90deg,
+    var(--primary-color),
+    #a8cfff) !important;
+  border-radius: 10px;
+}
+
+.progress {
+  background: #eef2f9 !important;
+  border-radius: 10px;
+  height: 6px;
+}

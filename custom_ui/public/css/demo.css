@@ -1,0 +1,143 @@
+/* ================================
+   TEAL DARK SIDEBAR — FULL LEFT FIX
+================================ */
+:root {
+  --teal:       #0F9D8A;
+  --teal-dk:    #0a7a6b;
+  --teal-lt:    #e0f5f2;
+  --teal-mid:   #3ec9b0;
+  --sb-bg:      #0d2e2b;
+  --sb-hover:   #163830;
+  --sb-active:  rgba(62,201,176,0.14);
+  --bg:         #eef2f8;
+  --card:       #ffffff;
+  --txt:        #1a2332;
+  --txt2:       #6b7a8d;
+  --bdr:        #e4eaf3;
+  --r:          10px;
+  --rsm:        7px;
+}
+
+/* ── REMOVE GLOBAL GAP ── */
+html, body {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* MAIN LAYOUT FIX */
+.layout-main {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+  width: 100% !important;
+  background: var(--bg) !important;
+}
+
+/* REMOVE CONTAINER GAP */
+.container,
+.page-container,
+.layout-main-section-wrapper {
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* ── TOPBAR ── */
+.navbar {
+  background: #fff !important;
+  border-bottom: 1px solid var(--bdr) !important;
+  height: 44px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* LOGO AREA */
+.navbar .navbar-header,
+.navbar-brand-wrapper {
+  background: var(--sb-bg) !important;
+  width: 240px !important;
+  min-width: 240px !important;
+  height: 44px !important;
+  padding: 0 18px !important;
+  margin: 0 !important;
+}
+
+/* ── SIDEBAR FULL LEFT ── */
+.desk-sidebar,
+.sidebar-column,
+.layout-side-section {
+  position: fixed !important;
+  top: 44px !important;
+  left: 0 !important;
+  bottom: 0 !important;
+
+  width: 240px !important;
+  min-width: 240px !important;
+
+  margin: 0 !important;
+  padding: 8px 0 !important;
+
+  background: var(--sb-bg) !important;
+  border-right: none !important;
+  z-index: 10 !important;
+}
+
+/* ── MAIN CONTENT SHIFT (IMPORTANT) ── */
+.layout-main-section {
+  margin-left: 240px !important;
+  padding: 12px !important;
+}
+
+/* ── SIDEBAR TEXT ── */
+.desk-sidebar .sidebar-group-title {
+  font-size: 9px !important;
+  font-weight: 800 !important;
+  letter-spacing: .12em !important;
+  text-transform: uppercase !important;
+  color: rgba(255,255,255,.28) !important;
+  padding: 12px 18px 4px !important;
+}
+
+/* NAV ITEMS */
+.desk-sidebar .item,
+.desk-sidebar .standard-sidebar-item {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 9px 18px !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  border-left: 3px solid transparent !important;
+  color: rgba(255,255,255,.58) !important;
+  font-size: 12.5px !important;
+  width: 100% !important;
+}
+
+/* HOVER */
+.desk-sidebar .item:hover {
+  background: var(--sb-hover) !important;
+  color: #fff !important;
+}
+
+/* ACTIVE */
+.desk-sidebar .item.active {
+  background: var(--sb-active) !important;
+  color: var(--teal-mid) !important;
+  border-left-color: var(--teal-mid) !important;
+}
+
+/* ── CARDS ── */
+.card, .widget, .form-page {
+  background: var(--card) !important;
+  border: 1px solid var(--bdr) !important;
+  border-radius: var(--r) !important;
+}
+
+/* ── INPUTS ── */
+.form-control {
+  border-radius: var(--rsm) !important;
+}
+
+/* ── BUTTONS ── */
+.btn-primary {
+  background: var(--teal) !important;
+  border-color: var(--teal) !important;
+}

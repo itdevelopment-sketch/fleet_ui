@@ -1,0 +1,130 @@
+/* ================================
+   🌿 LIGHT SOFT THEME
+================================ */
+:root {
+  --primary-color: #7fb3ff;
+  --accent-color: #a8e6cf;
+
+  --bg-color: #fdfefe;           /* very light */
+  --card-bg: #ffffff;
+  --text-color: #2f3542;
+
+  --border-color: #eef2f7;       /* softer border */
+  --hover-bg: #f7faff;
+
+  --radius: 12px;
+
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.03);
+  --shadow-md: 0 6px 16px rgba(0,0,0,0.06);
+}
+
+/* ================================
+   🌐 BACKGROUND
+================================ */
+body {
+  background-color: var(--bg-color) !important;
+}
+
+/* ================================
+   🔝 NAVBAR (SOFT WHITE)
+================================ */
+.navbar {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ================================
+   📂 SIDEBAR (VERY LIGHT)
+================================ */
+.desk-sidebar {
+  background: #fbfcfe !important;
+  border-right: 1px solid var(--border-color);
+}
+
+.desk-sidebar .item {
+  color: #4b5563 !important;
+  border-radius: var(--radius);
+  margin: 4px 8px;
+  padding: 8px 12px;
+  transition: all 0.2s ease;
+}
+
+.desk-sidebar .item:hover {
+  background: var(--hover-bg);
+  color: var(--primary-color) !important;
+  transform: translateX(2px);
+}
+
+/* ================================
+   📦 CARDS / SECTIONS
+================================ */
+.form-page,
+.layout-main-section,
+.card,
+.widget {
+  background: var(--card-bg) !important;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+/* subtle hover */
+.card:hover,
+.widget:hover {
+  box-shadow: var(--shadow-md);
+}
+
+/* ================================
+   🧾 INPUT FIELDS
+================================ */
+.form-control {
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  background: #ffffff;
+  transition: 0.2s;
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(127,179,255,0.15);
+}
+
+/* ================================
+   🔘 BUTTONS (LIGHT STYLE)
+================================ */
+.btn-primary {
+  background-color: var(--primary-color);
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  background-color: #6aa4f7;
+  transform: translateY(-1px);
+}
+
+/* ================================
+   📊 LIST / TABLE HOVER
+================================ */
+.list-row-container {
+  border-bottom: 1px solid var(--border-color);
+  transition: 0.2s;
+}
+
+.list-row-container:hover {
+  background-color: var(--hover-bg);
+}
+
+/* ================================
+   📏 SAFE SPACING
+================================ */
+.layout-main-section {
+  padding: 18px !important;
+}
+
+.container {
+  padding-left: 16px !important;
+  padding-right: 16px !important;
+}
