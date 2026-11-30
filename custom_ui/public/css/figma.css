@@ -325,6 +325,80 @@ header.navbar {
   background: rgba(255,255,255,0.10) !important;
 }
 
+/* ── Popups inside the sidebar: dark text on light background ──
+   Group-by / tags / views dropdowns and Link field (awesomplete)
+   suggestions open on a white panel inside the sidebar, so the white
+   span/p/label and teal link rules above made them unreadable.
+   Selectors are kept more specific than those rules on purpose. */
+.layout-side-section .dropdown-menu,
+.form-sidebar .dropdown-menu,
+.layout-side-section .awesomplete > ul,
+.form-sidebar .awesomplete > ul {
+  background: #ffffff !important;
+  border: 1px solid rgba(43,191,191,0.35) !important;
+}
+
+.layout-side-section .dropdown-menu li,
+.form-sidebar .dropdown-menu li {
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+.layout-side-section .dropdown-menu .dropdown-item,
+.form-sidebar .dropdown-menu .dropdown-item,
+.layout-side-section .dropdown-menu span:not(.indicator):not(.badge),
+.form-sidebar .dropdown-menu span:not(.indicator):not(.badge),
+.layout-side-section .dropdown-menu label,
+.form-sidebar .dropdown-menu label,
+.layout-side-section .dropdown-menu p,
+.form-sidebar .dropdown-menu p,
+.layout-side-section .awesomplete > ul > li,
+.form-sidebar .awesomplete > ul > li,
+.layout-side-section .awesomplete > ul a,
+.form-sidebar .awesomplete > ul a,
+.layout-side-section .awesomplete > ul p,
+.form-sidebar .awesomplete > ul p,
+.layout-side-section .awesomplete span:not(.indicator):not(.badge),
+.form-sidebar .awesomplete span:not(.indicator):not(.badge) {
+  color: #1a1a1a !important;
+  -webkit-text-fill-color: #1a1a1a !important;
+  font-weight: 500 !important;
+}
+
+/* Secondary text: group-by counts, Link "Filters applied for ..." hint */
+.layout-side-section .dropdown-menu span.group-by-count:not(.indicator):not(.badge),
+.form-sidebar .dropdown-menu span.group-by-count:not(.indicator):not(.badge),
+.layout-side-section .awesomplete span.text-muted:not(.indicator):not(.badge),
+.form-sidebar .awesomplete span.text-muted:not(.indicator):not(.badge) {
+  color: #6b7280 !important;
+  -webkit-text-fill-color: #6b7280 !important;
+}
+
+.layout-side-section .dropdown-menu .dropdown-item:hover,
+.form-sidebar .dropdown-menu .dropdown-item:hover,
+.layout-side-section .dropdown-menu .dropdown-item.active,
+.form-sidebar .dropdown-menu .dropdown-item.active,
+.layout-side-section .awesomplete > ul > li:hover,
+.form-sidebar .awesomplete > ul > li:hover,
+.layout-side-section .awesomplete > ul > li[aria-selected="true"],
+.form-sidebar .awesomplete > ul > li[aria-selected="true"] {
+  background: #e6f7f7 !important;
+}
+
+/* Value typed or selected inside sidebar Select / Link / Data controls */
+.layout-side-section .form-control,
+.form-sidebar .form-control,
+.layout-side-section select,
+.form-sidebar select {
+  color: #1a1a1a !important;
+  -webkit-text-fill-color: #1a1a1a !important;
+}
+.layout-side-section .form-control::placeholder,
+.form-sidebar .form-control::placeholder {
+  color: #999999 !important;
+  -webkit-text-fill-color: #999999 !important;
+}
+
 /* Right sidebar scrollbar */
 .layout-side-section::-webkit-scrollbar { width: 6px; }
 .layout-side-section::-webkit-scrollbar-track { background: transparent; }
