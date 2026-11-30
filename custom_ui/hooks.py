@@ -7,7 +7,6 @@ app_license = "mit"
 app_include_css = "/assets/custom_ui/css/figma.css"
 
 
-
 # Apps
 # ------------------
 
@@ -249,4 +248,3 @@ app_include_css = "/assets/custom_ui/css/figma.css"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
-
