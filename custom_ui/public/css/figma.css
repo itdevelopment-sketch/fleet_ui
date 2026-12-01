@@ -499,3 +499,81 @@ h5.section-head {
   box-shadow: 0 8px 20px rgba(0,0,0,0.08) !important;
   transition: 0.2s;
 }
+
+/* ══════════════════════════════════════════════════════════
+   FORM SIDEBAR — readable tag pills
+   Tag pills are light buttons, but the sidebar white-span rule
+   also hit their .pill-label, leaving the tag name invisible.
+   Inherit the pill's own text colour (dark, or the tag palette).
+══════════════════════════════════════════════════════════ */
+.layout-side-section .form-tag-row .data-pill span.pill-label:not(.indicator):not(.badge),
+.form-sidebar .form-tag-row .data-pill span.pill-label:not(.indicator):not(.badge) {
+  color: inherit !important;
+  -webkit-text-fill-color: currentColor !important;
+  font-weight: 500 !important;
+}
+
+/* ══════════════════════════════════════════════════════════
+   LEFT SIDEBAR — prevent label truncation
+   Frappe core forces .sidebar-item-label to nowrap + ellipsis,
+   which clips longer workspace names. Allow wrap so the full
+   text is shown.
+══════════════════════════════════════════════════════════ */
+.desk-sidebar .standard-sidebar-item,
+.desk-sidebar .sidebar-item-container .standard-sidebar-item {
+  overflow: visible !important;
+  height: auto !important;
+  min-height: 32px !important;
+  align-items: center !important;
+}
+
+.desk-sidebar .sidebar-item-label,
+.desk-sidebar .standard-sidebar-item .sidebar-item-label,
+.standard-sidebar-section .standard-sidebar-item .sidebar-item-label {
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  word-break: normal !important;
+  overflow-wrap: break-word !important;
+  line-height: 1.25 !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
+.desk-sidebar .standard-sidebar-item .item-anchor,
+.standard-sidebar-section .standard-sidebar-item .item-anchor {
+  overflow: visible !important;
+  white-space: normal !important;
+  align-items: center !important;
+}
+
+/* Collapse arrow on parent workspaces: trim its padding (outside edit
+   mode) so the label keeps room for a whole word. */
+.desk-sidebar .standard-sidebar-section:not(.show-control) .sidebar-item-control .drop-icon {
+  padding: 0 2px !important;
+}
+
+/* ══════════════════════════════════════════════════════════
+   FORM SIDEBAR — visible "+" buttons
+   Assigned To / Attachments / Tags / Share add buttons use the
+   default dark icon colour, which disappears on the dark sidebar.
+══════════════════════════════════════════════════════════ */
+.layout-side-section .form-sidebar-items .icon-btn,
+.form-sidebar .form-sidebar-items .icon-btn {
+  --icon-stroke: #2BBFBF;
+  opacity: 1 !important;
+}
+.layout-side-section .form-sidebar-items .icon-btn svg.es-icon,
+.form-sidebar .form-sidebar-items .icon-btn svg.es-icon,
+.layout-side-section .form-sidebar-items .icon-btn svg.icon,
+.form-sidebar .form-sidebar-items .icon-btn svg.icon {
+  fill: #2BBFBF !important;
+  stroke: #2BBFBF !important;
+}
+.layout-side-section .form-sidebar-items .icon-btn:hover svg.es-icon,
+.form-sidebar .form-sidebar-items .icon-btn:hover svg.es-icon,
+.layout-side-section .form-sidebar-items .icon-btn:hover svg.icon,
+.form-sidebar .form-sidebar-items .icon-btn:hover svg.icon {
+  fill: #ffffff !important;
+  stroke: #ffffff !important;
+}
